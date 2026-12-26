@@ -1,0 +1,6 @@
+{
+  "name": "FormPulse",
+  "description": "Daily personal trainer with animated exercise form guides, voice coaching, equipment/no-equipment workouts, calorie tracking, and tailored diet plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
